@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data (generated at runtime) — keep the folder, ignore the live log
+data/predictions_log.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
